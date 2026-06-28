@@ -14,9 +14,7 @@
     {
       "plugin": "@nx/js/typescript",
       "options": {
-        "typecheck": {
-          "targetName": "typecheck"
-        },
+        "typecheck": { "targetName": "typecheck" },
         "build": {
           "targetName": "build",
           "configName": "tsconfig.lib.json",
@@ -39,7 +37,7 @@
       }
     }
   ],
-  "nxCloudId": "6a409644c6ee1d998cd9c8ef",
+  "nxCloudId": "6a409be93caad17c00e8a9db",
   "analytics": false,
   "generators": {
     "@nx/react": {
@@ -49,13 +47,8 @@
         "linter": "none",
         "bundler": "vite"
       },
-      "component": {
-        "style": "css"
-      },
-      "library": {
-        "style": "css",
-        "linter": "none"
-      }
+      "component": { "style": "css" },
+      "library": { "style": "css", "linter": "none" }
     }
   }
 }
